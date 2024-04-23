@@ -2,6 +2,7 @@ We are team Athena‐yellow!
 
 Our team members: Zhan Shi, Huantao Li
 
+This is our timeline.
 
 | time   | progress |
 | ------ | -------- |
