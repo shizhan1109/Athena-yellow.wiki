@@ -1,7 +1,7 @@
 We are team Athena‐yellow!
 
 Athena-yellow\
-<https://github.com/shizhan1109/Athena-yellow/wiki/Athena%E2%80%90yellow>\
+<https://github.com/shizhan1109/Athena-yellow/wiki/index>\
 48323626, Zhan Shi \
 , Huantao Li
 
