@@ -3,7 +3,7 @@ We are team Athena‐yellow!
 Athena-yellow\
 <https://github.com/shizhan1109/Athena-yellow.wiki.git>\
 48323626, Zhan Shi \
-, Huantao Li\
+, Huantao Li
 
 Our team members: 48323626,Zhan Shi , Huantao Li
 
