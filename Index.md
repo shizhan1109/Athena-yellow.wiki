@@ -6,12 +6,22 @@ Athena-yellow\
 46435244, Huantao Li
 
 # Milestone
+
+## KPIs
+
+- **MotionTracking sensor**. Shaking on, shaking off. A fast way to switch on and off screen.
+- **Performance**. High resolution, 960x720 pixels, and low display latency.
+- **Apply MQTT**. Translate image from website to displays through MQTT.
+- **Auto wifi connecting**. Connect wifi without inputting password,even for a encrypt wifi.
+- **Fancy web dashboard**. Using tool Streamlit. Synchronize with uploaded image from websit.
+- **Computer vision**. Integrate image processing technic like image filtering and edge detection.
+
 ## DIKW
 
 ![image](https://github.com/shizhan1109/Athena-yellow/assets/80838084/d1e2cfdc-3a25-4ee8-a864-81aba5bf2205)
 
 
-Our team members: 48323626,Zhan Shi , Huantao Li
+
 
 This is our timeline.
 
