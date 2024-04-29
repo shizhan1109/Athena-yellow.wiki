@@ -22,7 +22,7 @@ Athena-yellow\
 
 ## Overview
 
-![image](https://github.com/shizhan1109/Athena-yellow/assets/80838084/d7dd9407-5ee1-4773-be9a-42ef01178835)
+![image](https://github.com/shizhan1109/Athena-yellow/assets/80838084/84cb1a6d-678c-4372-9a48-4feb7eba0798)
 
 
 
