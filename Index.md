@@ -5,7 +5,11 @@ Athena-yellow\
 48323626, Zhan Shi \
 46435244, Huantao Li
 
-# Milestone
+## Devices
+
+- 9 m5stack core2
+- 1 nRF52840 DK(blue board)
+- 1 server on PC
 
 ## KPIs
 
