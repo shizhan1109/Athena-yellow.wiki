@@ -8,6 +8,7 @@ Our team members: Zhan Shi, Huantao Li
 
 
 ## Scenario Description
+The primary objective of Athena-yellow is to develop a highly functional and user-friendly multi-display system that seamlessly integrates hardware and software components. 
 
 ## Team Member List and Roles
 
@@ -15,7 +16,8 @@ Our team members: Zhan Shi, Huantao Li
 
 46435244, Huantao Li : Develop the m5 board software. Implement GUI features. Integrate sensor functionalities. Modify the overall design when developing m5 by zephyr. Test and debug the m5 board.
 
-Our Team photo:
+Our Team photo:![f07b50b5be926adcfd38b5b67149386](https://github.com/shizhan1109/Athena-yellow/assets/80838084/3b50257d-849e-4f5c-8f7c-9c885ae798e1)
+
 
 ## This is our timeline.
 
@@ -62,19 +64,19 @@ Our Team photo:
 **Initialize**
 
 1. FLash the 9 m5core2s,
-2. Connect WiFi lihongtao.
+2. Connect WiFi lihuantao.
 
 **Reach network**
 
 1. Push reset button. M5core2s shows *waiting for Wi-Fi*. In the GUI, all the M5 icons turn red.
 2. Input Wi-Fi configuration `wifi csse4011demo-csse4011` in the blue board. The blue board will advertising configuration.
-3. The M5core2s connect to the new Wi-Fi, and show SSID, mac addr and IP on display. 
+3. The M5core2s connect to the new Wi-Fi, and show SSID, mac addr and IP on display. The 9 displays synchronize by NTP server.
 4. The M5core2s register IP to router, the GUI collects 9 IPs through mDNS protocol. In the GUI, click **search** button, the connected m5core2s' icons turn green. Place the m5 to the corresponding location.
 
 **Let's play**
 
 7. In the GUI, click **run**, start screen casting.
-8. Show one image in 9 displays. Shake it to turn on/off display. The 9 displays synchronize by NTP server.
+8. Show one image in 9 displays. Shake it to turn on display.
 9. Play an animation and even a video.
 
 ## Sensor
@@ -87,27 +89,30 @@ We utilize gravity accelerometers along the X, Y, and Z axes! Any axe changes wi
 ![image](https://github.com/shizhan1109/Athena-yellow/assets/80838084/390f1c4b-f714-478d-89f5-aba7e5102c82)
 
 
-## Logging
+## Build this project
 
+### m5_zephyr (abandon)
 <https://docs.zephyrproject.org/latest/boards/m5stack/m5stack_core2/doc/index.html>
+<https://github.com/IlievIliya92/esp32_zephyr>
 
-west build -b m5stack_core2/esp32/procpu zephyr/samples/hello_world -p
+west config build.board m5stack_core2/esp32/procpu  
+west build m5_zephyr -p -DSSID="csse4011demo" -DPSK="csse4011"  
+west flash  
+west espressif monitor  
 
-west config build.board m5stack_core2/esp32/procpu
-west build zephyr/samples/hello_world
-west build zephyr/samples/subsys/display/lvgl
-west build zephyr/samples/sensor/mpu6050 -- -DSHIELD=m5stack_core2_ext
-west build Athena-yellow/m5
-
-west espressif monitor
-
-examples
-modules/lib/gui/lvgl/examples/widgets/img/lv_example_img_1.c
-
-LCD IPS TFT 2”, 320x240 px screen (ILI9342C)
+### m5_arduino
+- select board: M5Stack-Core2
+- flash: m5_arduino\m5_tcp_server\m5_tcp_server.ino
 
 ### blue
 west build Athena-yellow/blue --pristine
+west flash
+minicom -c on -D /dev/ttyACM0
+
+### GUI
+python3 GUI\pyqt.py
+
+## Logging
 west build zephyr/tests/bluetooth/shell --pristine
 
 minicom -c on -D /dev/ttyACM0
@@ -124,6 +129,5 @@ bt adv-data 1609637373653430313164656d6f2d6373736534303131
 bt adv-start
 
 `wifi csse4011demo-csse4011`
-
 
 rm -rf ~/cheese/Athena-yellow/.git;cp -r ~/Documents/Athena-yellow/.git ~/cheese/Athena-yellow/
